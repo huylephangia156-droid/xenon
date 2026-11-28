@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Xenon (Xe) - Nguyên tố Khí hiếm Z = 54</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #070913;
+      --bg-card: #101629;
+      --accent-xenon: #a855f7;
+      --accent-cyan: #22d3ee;
+      --accent-indigo: #818cf8;
+    }
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background-color: var(--bg-dark);
+      color: #e2e8f0;
+      scroll-behavior: smooth;
+    }
+    .font-mono-code {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .glass-panel {
+      background: rgba(16, 22, 41, 0.78);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(168, 85, 247, 0.18);
+    }
+    .xenon-text {
+      background: linear-gradient(135deg, #f5f3ff 0%, #c084fc 48%, #22d3ee 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .tab-btn.active {
+      background: linear-gradient(135deg, rgba(168, 85, 247, 0.28), rgba(34, 211, 238, 0.2));
+      border-color: #c084fc;
+      color: #ffffff;
+      box-shadow: 0 0 18px rgba(168, 85, 247, 0.28);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-purple-500 selection:text-white">
+
+  <!-- Thanh điều hướng -->
+  <header class="sticky top-0 z-50 glass-panel border-b border-purple-950/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-purple-400 via-fuchsia-500 to-cyan-400 flex items-center justify-center text-slate-950 font-extrabold text-lg shadow-md">
+          Xe
+        </div>
+        <div>
+          <span class="font-bold text-slate-100 tracking-wide">XENON</span>
+          <span class="text-xs block text-purple-300/80 font-mono-code">Z = 54 • Khí hiếm chu kỳ 5</span>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#tong-quan" class="hover:text-purple-300 transition">Nguyên tử Bohr 2D</a>
+        <a href="#tinh-chat" class="hover:text-purple-300 transition">Tính chất & Hợp chất</a>
+        <a href="#ung-dung" class="hover:text-purple-300 transition">Ứng dụng</a>
+        <a href="#lich-su" class="hover:text-purple-300 transition">Lịch sử & Đặc điểm</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section + Mô hình Bohr 2D -->
+  <section id="tong-quan" class="relative overflow-hidden py-12 lg:py-16">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-purple-900/25 via-slate-950 to-slate-950 -z-10"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Cột thông tin nguyên tố -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/15 border border-purple-400/30 text-purple-200 text-xs font-semibold tracking-wider uppercase">
+            <span>Nguyên tố thứ 54</span>
+            <span>•</span>
+            <span>Khí hiếm nặng (Noble Gas)</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight xenon-text">
+            Xenon (Xe)
+          </h1>
+
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+            Xenon là một <strong class="text-white">khí hiếm nặng, không màu, không mùi</strong>, phát ra ánh sáng xanh tím hoặc xanh lam rực rỡ khi được kích thích bằng dòng điện cao áp. Dù thuộc nhóm khí hiếm bền vững, Xenon vẫn có thể tạo nhiều hợp chất hóa học thú vị với Flo và Oxy nhờ bán kính nguyên tử lớn và năng lượng ion hóa thấp hơn so với các khí hiếm nhẹ.
+          </p>
+
+          <!-- Bảng thông số cơ bản -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
+            <div class="glass-panel p-3.5 rounded-xl">
+              <div class="text-xs text-slate-400">Số hiệu nguyên tử (Z)</div>
+              <div class="text-xl font-bold text-white font-mono-code mt-0.5">54</div>
+            </div>
+            <div class="glass-panel p-3.5 rounded-xl">
+              <div class="text-xs text-slate-400">Nguyên tử khối</div>
+              <div class="text-xl font-bold text-white font-mono-code mt-0.5">131.293 u</div>
+            </div>
+            <div class="glass-panel p-3.5 rounded-xl">
+              <div class="text-xs text-slate-400">Độ âm điện (Pauling)</div>
+              <div class="text-xl font-bold text-purple-300 font-mono-code mt-0.5">2.60</div>
+            </div>
+            <div class="glass-panel p-3.5 rounded-xl">
+              <div class="text-xs text-slate-400">Nhiệt độ nóng chảy</div>
+              <div class="text-lg font-bold text-slate-100 font-mono-code mt-0.5">-111.75 °C</div>
+            </div>
+            <div class="glass-panel p-3.5 rounded-xl">
+              <div class="text-xs text-slate-400">Nhiệt độ sôi</div>
+              <div class="text-lg font-bold text-slate-100 font-mono-code mt-0.5">-108.099 °C</div>
+            </div>
+            <div class="glass-panel p-3.5 rounded-xl">
+              <div class="text-xs text-slate-400">Khối lượng riêng (STP)</div>
+              <div class="text-lg font-bold text-cyan-300 font-mono-code mt-0.5">5.894 g/L</div>
+            </div>
+          </div>
+
+          <!-- Cấu hình electron -->
+          <div class="glass-panel p-4 rounded-xl border-l-4 border-purple-400">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Cấu hình Electron</span>
+              <span class="text-xs text-purple-300 font-mono-code">5 lớp vỏ: 2 • 8 • 18 • 18 • 8</span>
+            </div>
+            <div class="font-mono-code text-base sm:text-lg text-white font-semibold mt-1">
+              [Kr] 4d<sup>10</sup> 5s<sup>2</sup> 5p<sup>6</sup>
+            </div>
+            <p class="text-xs text-slate-400 mt-1.5">
+              Lớp vỏ ngoài cùng 5s² 5p⁶ đạt cấu hình bát tử (8 electron hóa trị), nhưng các orbital d trống và khoảng cách xa hạt nhân cho phép mở rộng liên kết hóa trị (<span class="text-purple-200 font-mono-code">+2, +4, +6, +8</span>).
+            </p>
+          </div>
+        </div>
+
+        <!-- Cột Mô hình Bohr 2D HTML5 Canvas -->
+        <div class="lg:col-span-6">
+          <div class="glass-panel rounded-2xl p-5 sm:p-6 shadow-2xl border border-purple-500/25">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <div>
+                <h2 class="text-base font-bold text-white">Mô hình Nguyên tử Bohr 2D (<sup>131</sup>Xe)</h2>
+                <p class="text-xs text-slate-400">Hạt nhân: 54 Proton, 77 Neutron • 54 Electron quay trên 5 quỹ đạo</p>
+              </div>
+              <span class="px-2.5 py-1 rounded bg-purple-500/20 border border-purple-400/35 text-purple-200 text-xs font-mono-code">
+                Lớp O: 8e⁻ bát tử
+              </span>
+            </div>
+
+            <!-- Canvas Container -->
+            <div class="relative w-full aspect-square max-w-[460px] mx-auto flex items-center justify-center bg-slate-950/90 rounded-xl border border-slate-800/90 overflow-hidden">
+              <canvas id="bohrCanvas" width="460" height="460" class="w-full h-full"></canvas>
+            </div>
+
+            <!-- Bảng điều khiển mô hình -->
+            <div class="mt-4 pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
+              <div class="flex items-center gap-2">
+                <button id="togglePlayBtn" class="px-3.5 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white text-xs font-semibold transition flex items-center gap-1.5">
+                  <span id="playIcon">⏸</span>
+                  <span id="playText">Tạm dừng</span>
+                </button>
+                <button id="toggleLabelsBtn" class="px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold border border-slate-700 transition">
+                  Ẩn nhãn lớp
+                </button>
+              </div>
+
+              <div class="flex items-center gap-2.5 flex-1 max-w-[210px]">
+                <label for="speedRange" class="text-xs text-slate-400 whitespace-nowrap">Tốc độ:</label>
+                <input id="speedRange" type="range" min="0.2" max="2.5" step="0.1" value="1" class="w-full accent-purple-400 cursor-pointer">
+                <span id="speedVal" class="text-xs font-mono-code text-slate-300 w-8">1.0x</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Tính chất Vật lý, Hóa học & Bộ chuyển đổi cấu trúc hợp chất SVG 2D -->
+  <section id="tinh-chat" class="py-14 border-t border-slate-800/80 bg-slate-950/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Tính chất & Hình học Hợp chất Xenon</h2>
+        <p class="text-slate-400 mt-2 text-sm sm:text-base">
+          Khám phá khả năng tạo hợp chất của khí hiếm Xenon và quan sát mô hình VSEPR 2D của các phân tử tiêu biểu.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Cột trái: Tính chất Vật lý & Hóa học -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="glass-panel p-6 rounded-2xl">
+            <h3 class="text-lg font-bold text-slate-100 flex items-center gap-2 mb-3">
+              <span class="w-2.5 h-2.5 rounded-full bg-purple-400"></span>
+              Tính chất Vật lý Đặc trưng
+            </h3>
+            <ul class="space-y-2.5 text-sm text-slate-300 leading-relaxed">
+              <li>• <strong class="text-white">Khí rất nặng:</strong> Tỷ trọng lớn hơn không khí khoảng 4.5 lần, dễ lắng xuống vùng trũng và có thể tạo hiệu ứng thay đổi cao độ giọng nói trầm ấm khi hít thử nghiệm y sinh có kiểm soát.</li>
+              <li>• <strong class="text-white">Quang phổ phát xạ rực rỡ:</strong> Khi phóng điện qua khí Xenon trong ống chân không, nguyên tử phát ra vạch quang phổ xanh lam và tím đặc trưng, gần với ánh sáng ban ngày.</li>
+              <li>• <strong class="text-white">Khoảng nhiệt độ lỏng hẹp:</strong> Chuyển từ rắn sang lỏng ở -111.75 °C và hóa hơi ở -108.099 °C (chênh lệch khoảng 3.65 °C ở áp suất chuẩn).</li>
+            </ul>
+          </div>
+
+          <div class="glass-panel p-6 rounded-2xl">
+            <h3 class="text-lg font-bold text-slate-100 flex items-center gap-2 mb-3">
+              <span class="w-2.5 h-2.5 rounded-full bg-cyan-400"></span>
+              Hóa học Khí hiếm (Noble Gas Chemistry)
+            </h3>
+            <ul class="space-y-2.5 text-sm text-slate-300 leading-relaxed">
+              <li>• <strong class="text-white">Phản ứng trực tiếp với Flo:</strong> Khi chiếu sáng hoặc đun nóng với khí <span class="font-mono-code text-cyan-300">F₂</span>, Xenon tạo thành các florua bền ở nhiệt độ phòng như <span class="font-mono-code text-purple-200">XeF₂</span>, <span class="font-mono-code text-purple-200">XeF₄</span> và <span class="font-mono-code text-purple-200">XeF₆</span>.</li>
+              <li>• <strong class="text-white">Thủy phân tạo Oxit & Axit:</strong> Thủy phân florua Xenon tạo ra <span class="font-mono-code text-purple-200">XeO₃</span> hoặc <span class="font-mono-code text-purple-200">XeO₄</span> — những chất oxi hóa rất mạnh.</li>
+              <li>• <strong class="text-white">Clathrate & Hợp chất phối trí:</strong> Có thể bị nhốt trong lồng phân tử nước (hydrate) dưới áp suất cao hoặc tạo liên kết với vàng/nhóm siêu axit.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Cột phải: Trình khám phá cấu trúc hợp chất SVG 2D tương tác -->
+        <div class="lg:col-span-7">
+          <div class="glass-panel p-6 rounded-2xl h-full flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap gap-2 mb-6" id="structureTabs">
+                <button data-key="xef2" class="tab-btn active px-3.5 py-2 rounded-xl border border-slate-700 text-xs sm:text-sm font-semibold text-slate-300 transition">
+                  Xenon diflorua (XeF₂)
+                </button>
+                <button data-key="xef4" class="tab-btn px-3.5 py-2 rounded-xl border border-slate-700 text-xs sm:text-sm font-semibold text-slate-300 transition">
+                  Xenon tetraflorua (XeF₄)
+                </button>
+                <button data-key="xeo3" class="tab-btn px-3.5 py-2 rounded-xl border border-slate-700 text-xs sm:text-sm font-semibold text-slate-300 transition">
+                  Xenon trioxit (XeO₃)
+                </button>
+                <button data-key="xeo4" class="tab-btn px-3.5 py-2 rounded-xl border border-slate-700 text-xs sm:text-sm font-semibold text-slate-300 transition">
+                  Xenon tetroxit (XeO₄)
+                </button>
+              </div>
+
+              <!-- Khung hiển thị SVG 2D -->
+              <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4 flex items-center justify-center min-h-[260px]" id="svgDisplayBox">
+                <!-- SVG được render bằng JavaScript -->
+              </div>
+            </div>
+
+            <!-- Mô tả chi tiết dạng đang chọn -->
+            <div class="mt-5 pt-4 border-t border-slate-800" id="structureInfoBox">
+              <!-- Nội dung cập nhật bằng JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ứng dụng Thực tiễn -->
+  <section id="ung-dung" class="py-14 border-t border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Ứng dụng Thực tiễn & Công nghệ Tiên tiến</h2>
+        <p class="text-slate-400 mt-2 text-sm sm:text-base">
+          Từ động cơ đẩy ion trong không gian đến đèn chiếu sáng cường độ cao và chẩn đoán hình ảnh y học.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="glass-panel p-6 rounded-2xl hover:border-purple-400/50 transition">
+          <div class="w-11 h-11 rounded-xl bg-purple-500/15 border border-purple-400/30 flex items-center justify-center text-purple-300 font-bold text-lg mb-4">
+            01
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Động cơ Ion Tàu vũ trụ</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Nhờ nguyên tử khối lớn (131.29 u) và dễ bị ion hóa, Xenon là nhiên liệu đẩy ion tiêu chuẩn cho các tàu thăm dò không gian (như Deep Space 1, Hayabusa, Dawn), tạo lực đẩy bền bỉ với hiệu suất nhiên liệu vượt trội.
+          </p>
+        </div>
+
+        <div class="glass-panel p-6 rounded-2xl hover:border-purple-400/50 transition">
+          <div class="w-11 h-11 rounded-xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-300 font-bold text-lg mb-4">
+            02
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Đèn Hồ quang & Máy chiếu</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Đèn phóng điện hồ quang Xenon tạo phổ ánh sáng trắng gần giống ánh sáng mặt trời, dùng trong máy chiếu rạp phim IMAX, đèn pha ô tô cao cấp, đèn nháy máy ảnh và thiết bị mô phỏng bức xạ mặt trời.
+          </p>
+        </div>
+
+        <div class="glass-panel p-6 rounded-2xl hover:border-purple-400/50 transition">
+          <div class="w-11 h-11 rounded-xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-300 font-bold text-lg mb-4">
+            03
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Y học & Chụp CT Tưới máu</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Khí Xenon hòa tan tốt trong máu và vượt qua hàng rào máu - não, hỗ trợ chụp cắt lớp vi tính (CT) đánh giá tưới máu não và phổi; đồng thời được nghiên cứu làm khí gây mê ít tác dụng phụ tim mạch.
+          </p>
+        </div>
+
+        <div class="glass-panel p-6 rounded-2xl hover:border-purple-400/50 transition">
+          <div class="w-11 h-11 rounded-xl bg-fuchsia-500/15 border border-fuchsia-400/30 flex items-center justify-center text-fuchsia-300 font-bold text-lg mb-4">
+            04
+          </div>
+          <h3 class="text-lg font-bold text-white mb-2">Laser Excimer & Bán dẫn</h3>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Hỗn hợp khí hiếm và halogen chứa Xenon (như <span class="font-mono-code text-purple-200">XeCl</span>, <span class="font-mono-code text-purple-200">XeF</span>) phát laser tử ngoại mạnh phục vụ quang khắc vi mạch, phẫu thuật mắt và nghiên cứu quang phổ.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lịch sử & Đặc điểm lưu ý -->
+  <section id="lich-su" class="py-14 border-t border-slate-800/80 bg-slate-950/60">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        
+        <!-- Dòng thời gian lịch sử -->
+        <div class="lg:col-span-7 glass-panel p-6 sm:p-8 rounded-2xl">
+          <h2 class="text-2xl font-bold text-white mb-6">Dòng thời gian Lịch sử Khám phá</h2>
+          <div class="space-y-6 border-l-2 border-purple-500/40 pl-5 ml-2">
+            <div class="relative">
+              <span class="w-3 h-3 rounded-full bg-purple-400 absolute -left-[27px] top-1.5"></span>
+              <div class="text-xs font-mono-code text-purple-300 font-semibold">1898 • ĐẠI HỌC UNIVERSITY COLLEGE LONDON</div>
+              <h3 class="text-base font-bold text-white mt-0.5">Ramsay và Travers phát hiện Xenon</h3>
+              <p class="text-sm text-slate-300 mt-1">
+                Sir William Ramsay và Morris Travers phân lập Xenon từ cặn bay hơi của không khí lỏng, sau khi đã tìm ra Krypton và Neon trước đó trong cùng năm. Tên gọi xuất phát từ tiếng Hy Lạp <em>xenos</em> nghĩa là <strong>"xa lạ"</strong> hoặc <strong>"lạ lẫm"</strong>.
+              </p>
+            </div>
+
+            <div class="relative">
+              <span class="w-3 h-3 rounded-full bg-cyan-400 absolute -left-[27px] top-1.5"></span>
+              <div class="text-xs font-mono-code text-cyan-300 font-semibold">1962 • BƯỚC NGOẶT HÓA HỌC KHÍ HIẾM</div>
+              <h3 class="text-base font-bold text-white mt-0.5">Neil Bartlett tổng hợp hợp chất Xenon đầu tiên</h3>
+              <p class="text-sm text-slate-300 mt-1">
+                Sau thành công với <span class="font-mono-code">XePtF₆</span>, các hợp chất florua đơn giản như <span class="font-mono-code">XeF₄</span> nhanh chóng được tổng hợp và xác nhận, phá vỡ quan niệm cũ rằng khí hiếm hoàn toàn trơ về mặt hóa học.
+              </p>
+            </div>
+
+            <div class="relative">
+              <span class="w-3 h-3 rounded-full bg-indigo-400 absolute -left-[27px] top-1.5"></span>
+              <div class="text-xs font-mono-code text-indigo-300 font-semibold">THẾ KỶ XX–XXI • KỶ NGUYÊN KHÔNG GIAN & QUANG HỌC</div>
+              <h3 class="text-base font-bold text-white mt-0.5">Ứng dụng rộng rãi trong hàng không vũ trụ và chiếu sáng</h3>
+              <p class="text-sm text-slate-300 mt-1">
+                Xenon trở thành lựa chọn hàng đầu cho động cơ đẩy ion vệ tinh, đèn chiếu sáng chuyên dụng và các đầu dò vật lý hạt/vật chất tối sử dụng Xenon lỏng siêu tinh khiết.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lưu ý An toàn & Trữ lượng -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="rounded-2xl p-6 sm:p-7 bg-gradient-to-br from-amber-950/50 via-slate-900 to-slate-900 border border-amber-500/35 shadow-lg">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-amber-500/20 border border-amber-400/40 flex items-center justify-center text-amber-300 font-extrabold text-lg">
+                !
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-amber-200">Lưu ý An toàn & Thao tác</h3>
+                <span class="text-xs text-amber-300/80">Ngạt khí do chiếm chỗ & Hợp chất oxi hóa mạnh</span>
+              </div>
+            </div>
+
+            <ul class="space-y-3 text-sm text-slate-200 leading-relaxed mt-4">
+              <li>
+                <strong class="text-amber-300">Nguy cơ gây ngạt trong không gian kín:</strong> Khí Xenon không độc trực tiếp nhưng nặng hơn không khí nhiều lần, dễ tích tụ ở tầng thấp và làm giảm nồng độ Oxy nếu rò rỉ trong khu vực thông gió kém.
+              </li>
+              <li>
+                <strong class="text-rose-300">Hợp chất Florua & Oxit rất hoạt động:</strong> Các hợp chất như <span class="font-mono-code text-rose-200">XeF₄</span>, <span class="font-mono-code text-rose-200">XeO₃</span> và <span class="font-mono-code text-rose-200">XeO₄</span> là chất oxi hóa cực mạnh, dễ phân hủy hoặc phản ứng mãnh liệt với chất hữu cơ và độ ẩm.
+              </li>
+              <li>
+                <strong class="text-cyan-200">Bảo quản khí nén:</strong> Bình khí Xenon nén cần được cố định chắc chắn, thông gió đầy đủ và sử dụng van giảm áp chuyên dụng.
+              </li>
+            </ul>
+          </div>
+
+          <div class="glass-panel p-5 rounded-2xl">
+            <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1">Độ hiếm trong khí quyển</div>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Xenon chỉ chiếm khoảng <strong class="text-white">0.087 ppm</strong> (khoảng 1 phần trong 11.5 triệu phần thể tích) không khí khô ở Trái Đất và được thu hồi chủ yếu làm sản phẩm phụ trong các nhà máy tách khí quyển quy mô lớn.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">
+    <div class="max-w-7xl mx-auto px-4">
+      Tài liệu khoa học tương tác về nguyên tố Xenon (Xe • Z = 54) • Thiết kế trực quan hóa 2D thuần HTML/CSS/JS.
+    </div>
+  </footer>
+
+  <!-- Script điều khiển Mô hình Bohr 2D & Bộ chuyển đổi Cấu trúc SVG -->
+  <script>
+    // ==========================================
+    // 1. MÔ HÌNH NGUYÊN TỬ BOHR 2D (HTML5 CANVAS)
+    // ==========================================
+    const canvas = document.getElementById('bohrCanvas');
+    const ctx = canvas.getContext('2d');
+
+    const shells = [
+      { name: 'K', count: 2,  radius: 54,  speed: 1.5,  color: '#38bdf8' },
+      { name: 'L', count: 8,  radius: 85,  speed: -1.1, color: '#60a5fa' },
+      { name: 'M', count: 18, radius: 118, speed: 0.82, color: '#818cf8' },
+      { name: 'N', count: 18, radius: 154, speed: -0.6, color: '#a78bfa' },
+      { name: 'O', count: 8,  radius: 192, speed: 0.45, color: '#e879f9', valence: true }
+    ];
+
+    // Tạo hạt nhân gồm 54 proton và 77 neutron xếp cụm 2D (tổng 131 nucleon)
+    const nucleons = [];
+    const totalNucleons = 131;
+    for (let i = 0; i < totalNucleons; i++) {
+      const goldenAngle = i * 2.39996323;
+      const r = 25 * Math.sqrt(i / totalNucleons);
+      nucleons.push({
+        x: r * Math.cos(goldenAngle),
+        y: r * Math.sin(goldenAngle),
+        isProton: i < 54
+      });
+    }
+    nucleons.sort(() => Math.random() - 0.5);
+
+    let isPlaying = true;
+    let showLabels = true;
+    let speedMultiplier = 1.0;
+    let globalAngle = 0;
+    let lastTime = performance.now();
+
+    function drawBohr(now) {
+      const dt = (now - lastTime) / 1000;
+      lastTime = now;
+
+      if (isPlaying) {
+        globalAngle += dt * speedMultiplier;
+      }
+
+      const w = canvas.width;
+      const h = canvas.height;
+      const cx = w / 2;
+      const cy = h / 2;
+
+      ctx.clearRect(0, 0, w, h);
+
+      // Hào quang phát sáng đặc trưng của Xenon
+      const glow = ctx.createRadialGradient(cx, cy, 4, cx, cy, 52);
+      glow.addColorStop(0, 'rgba(192, 132, 252, 0.45)');
+      glow.addColorStop(1, 'rgba(34, 211, 238, 0)');
+      ctx.fillStyle = glow;
+      ctx.beginPath();
+      ctx.arc(cx, cy, 52, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Vẽ các quỹ đạo lớp vỏ
+      shells.forEach((shell) => {
+        ctx.beginPath();
+        ctx.arc(cx, cy, shell.radius, 0, Math.PI * 2);
+        ctx.strokeStyle = shell.valence ? 'rgba(232, 121, 249, 0.38)' : 'rgba(148, 163, 184, 0.22)';
+        ctx.lineWidth = shell.valence ? 1.5 : 1;
+        if (shell.valence) {
+          ctx.setLineDash([4, 4]);
+        } else {
+          ctx.setLineDash([]);
+        }
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        if (showLabels) {
+          ctx.fillStyle = shell.valence ? '#e879f9' : '#94a3b8';
+          ctx.font = '600 11px "JetBrains Mono", monospace';
+          ctx.fillText(`${shell.name}(${shell.count})`, cx - 18, cy - shell.radius - 4);
+        }
+      });
+
+      // Vẽ các hạt trong hạt nhân
+      nucleons.forEach((n) => {
+        ctx.beginPath();
+        ctx.arc(cx + n.x, cy + n.y, 3.2, 0, Math.PI * 2);
+        ctx.fillStyle = n.isProton ? '#c084fc' : '#94a3b8';
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(15, 23, 42, 0.65)';
+        ctx.lineWidth = 0.7;
+        ctx.stroke();
+      });
+
+      // Nhãn hạt nhân trung tâm
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.82)';
+      ctx.beginPath();
+      ctx.roundRect(cx - 16, cy - 9, 32, 18, 5);
+      ctx.fill();
+      ctx.fillStyle = '#f5f3ff';
+      ctx.font = '700 11px "JetBrains Mono", monospace';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText('Xe', cx, cy);
+      ctx.textAlign = 'start';
+      ctx.textBaseline = 'alphabetic';
+
+      // Vẽ electron chuyển động trên từng lớp
+      shells.forEach((shell, sIdx) => {
+        const step = (Math.PI * 2) / shell.count;
+        for (let i = 0; i < shell.count; i++) {
+          const theta = i * step + globalAngle * shell.speed + sIdx * 0.35;
+          const ex = cx + shell.radius * Math.cos(theta);
+          const ey = cy + shell.radius * Math.sin(theta);
+
+          if (shell.valence) {
+            ctx.beginPath();
+            ctx.arc(ex, ey, 7.5, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(232, 121, 249, 0.25)';
+            ctx.fill();
+          }
+
+          ctx.beginPath();
+          ctx.arc(ex, ey, shell.valence ? 4.2 : 3.4, 0, Math.PI * 2);
+          ctx.fillStyle = shell.color;
+          ctx.fill();
+        }
+      });
+
+      requestAnimationFrame(drawBohr);
+    }
+    requestAnimationFrame(drawBohr);
+
+    // Sự kiện nút điều khiển
+    const togglePlayBtn = document.getElementById('togglePlayBtn');
+    const playIcon = document.getElementById('playIcon');
+    const playText = document.getElementById('playText');
+    togglePlayBtn.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      playIcon.textContent = isPlaying ? '⏸' : '▶';
+      playText.textContent = isPlaying ? 'Tạm dừng' : 'Tiếp tục';
+    });
+
+    const toggleLabelsBtn = document.getElementById('toggleLabelsBtn');
+    toggleLabelsBtn.addEventListener('click', () => {
+      showLabels = !showLabels;
+      toggleLabelsBtn.textContent = showLabels ? 'Ẩn nhãn lớp' : 'Hiện nhãn lớp';
+    });
+
+    const speedRange = document.getElementById('speedRange');
+    const speedVal = document.getElementById('speedVal');
+    speedRange.addEventListener('input', (e) => {
+      speedMultiplier = parseFloat(e.target.value);
+      speedVal.textContent = speedMultiplier.toFixed(1) + 'x';
+    });
+
+    // ==========================================
+    // 2. BỘ CHUYỂN ĐỔI CẤU TRÚC HỢP CHẤT SVG 2D
+    // ==========================================
+    const structureData = {
+      xef2: {
+        title: 'Xenon diflorua (XeF₂) — Cấu trúc Thẳng (Linear)',
+        formula: 'XeF₂ (Số oxi hóa +2 • VSEPR AX₂E₃)',
+        desc: 'Nguyên tử Xe trung tâm liên kết với 2 nguyên tử F thẳng hàng (góc 180°), cùng 3 cặp electron tự do nằm trên mặt phẳng xích đạo tạo hình lưỡng chóp tam giác cho các cặp điện tử.',
+        svg: `
+          <svg viewBox="0 0 420 220" class="w-full max-w-[420px] h-auto">
+            <!-- Liên kết thẳng F - Xe - F -->
+            <line x1="95" y1="110" x2="325" y2="110" stroke="#c084fc" stroke-width="4"/>
+            <!-- 3 cặp electron tự do xích đạo -->
+            <ellipse cx="210" cy="56" rx="18" ry="10" fill="rgba(232,121,249,0.14)" stroke="#e879f9" stroke-dasharray="3 2"/>
+            <circle cx="205" cy="56" r="3" fill="#e879f9"/><circle cx="215" cy="56" r="3" fill="#e879f9"/>
+            <ellipse cx="210" cy="164" rx="18" ry="10" fill="rgba(232,121,249,0.14)" stroke="#e879f9" stroke-dasharray="3 2"/>
+            <circle cx="205" cy="164" r="3" fill="#e879f9"/><circle cx="215" cy="164" r="3" fill="#e879f9"/>
+            <ellipse cx="255" cy="82" rx="14" ry="8" fill="rgba(232,121,249,0.14)" stroke="#e879f9" stroke-dasharray="3 2"/>
+            <circle cx="252" cy="82" r="2.6" fill="#e879f9"/><circle cx="259" cy="82" r="2.6" fill="#e879f9"/>
+
+            <!-- Nguyên tử trung tâm Xe -->
+            <circle cx="210" cy="110" r="22" fill="#a855f7"/><text x="210" y="115" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Xe</text>
+            <!-- 2 nguyên tử F -->
+            <circle cx="95" cy="110" r="17" fill="#22d3ee"/><text x="95" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#083344">F</text>
+            <circle cx="325" cy="110" r="17" fill="#22d3ee"/><text x="325" y="115" text-anchor="middle" font-size="12" font-weight="700" fill="#083344">F</text>
+            <text x="210" y="198" text-anchor="middle" fill="#cbd5e1" font-size="11" font-family="monospace">Góc liên kết F–Xe–F = 180° (Phân tử không phân cực)</text>
+          </svg>
+        `
+      },
+      xef4: {
+        title: 'Xenon tetraflorua (XeF₄) — Cấu trúc Vuông phẳng',
+        formula: 'XeF₄ (Số oxi hóa +4 • VSEPR AX₄E₂)',
+        desc: 'Bốn nguyên tử Flo nằm ở 4 đỉnh hình vuông quanh nguyên tử Xe (góc 90°), còn 2 cặp electron tự do nằm đối xứng ở hai phía trên và dưới mặt phẳng phân tử.',
+        svg: `
+          <svg viewBox="0 0 420 220" class="w-full max-w-[420px] h-auto">
+            <!-- Khung vuông nối 4 nguyên tử F -->
+            <polygon points="210,45 275,110 210,175 145,110" fill="rgba(34,211,238,0.06)" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="4 3"/>
+            <!-- Liên kết Xe - F -->
+            <line x1="210" y1="110" x2="210" y2="45" stroke="#c084fc" stroke-width="3.5"/>
+            <line x1="210" y1="110" x2="275" y2="110" stroke="#c084fc" stroke-width="3.5"/>
+            <line x1="210" y1="110" x2="210" y2="175" stroke="#c084fc" stroke-width="3.5"/>
+            <line x1="210" y1="110" x2="145" y2="110" stroke="#c084fc" stroke-width="3.5"/>
+            <!-- Trung tâm Xe -->
+            <circle cx="210" cy="110" r="21" fill="#a855f7"/><text x="210" y="115" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Xe</text>
+            <!-- 4 nguyên tử F -->
+            <circle cx="210" cy="45" r="16" fill="#22d3ee"/><text x="210" y="49" text-anchor="middle" font-size="12" font-weight="700" fill="#083344">F</text>
+            <circle cx="275" cy="110" r="16" fill="#22d3ee"/><text x="275" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="#083344">F</text>
+            <circle cx="210" cy="175" r="16" fill="#22d3ee"/><text x="210" y="179" text-anchor="middle" font-size="12" font-weight="700" fill="#083344">F</text>
+            <circle cx="145" cy="110" r="16" fill="#22d3ee"/><text x="145" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="#083344">F</text>
+            <text x="342" y="65" fill="#e879f9" font-size="10" font-family="monospace">2 cặp e⁻</text>
+            <text x="342" y="78" fill="#e879f9" font-size="10" font-family="monospace">trên/dưới</text>
+            <text x="210" y="206" text-anchor="middle" fill="#cbd5e1" font-size="11" font-family="monospace">Hình học vuông phẳng (Square planar • Góc 90°)</text>
+          </svg>
+        `
+      },
+      xeo3: {
+        title: 'Xenon trioxit (XeO₃) — Cấu trúc Tháp Tam giác',
+        formula: 'XeO₃ (Số oxi hóa +6 • VSEPR AX₃E)',
+        desc: 'Phân tử có dạng tháp tam giác tương tự NH₃ và IO₃⁻, với 3 liên kết đôi cộng hóa trị Xe=O và 1 cặp electron tự do đẩy các liên kết xuống dưới, khiến XeO₃ có tính nổ khi ở trạng thái khan.',
+        svg: `
+          <svg viewBox="0 0 420 220" class="w-full max-w-[420px] h-auto">
+            <!-- Liên kết đôi Xe = O -->
+            <line x1="206" y1="54" x2="116" y2="146" stroke="#f43f5e" stroke-width="2.5"/>
+            <line x1="214" y1="58" x2="124" y2="150" stroke="#f43f5e" stroke-width="2.5"/>
+
+            <line x1="210" y1="56" x2="210" y2="168" stroke="#f43f5e" stroke-width="2.5"/>
+            <line x1="216" y1="56" x2="216" y2="168" stroke="#f43f5e" stroke-width="2.5"/>
+
+            <line x1="214" y1="54" x2="304" y2="146" stroke="#f43f5e" stroke-width="2.5"/>
+            <line x1="206" y1="58" x2="296" y2="150" stroke="#f43f5e" stroke-width="2.5"/>
+
+            <!-- Trung tâm Xe -->
+            <circle cx="210" cy="54" r="20" fill="#a855f7"/><text x="210" y="59" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Xe</text>
+            <!-- 3 nguyên tử O -->
+            <circle cx="118" cy="150" r="16" fill="#f43f5e"/><text x="118" y="154" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">O</text>
+            <circle cx="213" cy="170" r="16" fill="#f43f5e"/><text x="213" y="174" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">O</text>
+            <circle cx="302" cy="150" r="16" fill="#f43f5e"/><text x="302" y="154" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">O</text>
+            <text x="210" y="205" text-anchor="middle" fill="#fda4af" font-size="11" font-family="monospace">Tháp tam giác (Trigonal pyramidal • Chất oxi hóa mạnh)</text>
+          </svg>
+        `
+      },
+      xeo4: {
+        title: 'Xenon tetroxit (XeO₄) — Cấu trúc Tứ diện đều',
+        formula: 'XeO₄ (Số oxi hóa +8 • VSEPR AX₄)',
+        desc: 'Đạt trạng thái oxi hóa cực đại +8 của Xenon với 4 liên kết đôi Xe=O hướng về 4 đỉnh tứ diện đều (góc 109.5°), không còn cặp electron hóa trị tự do trên nguyên tử trung tâm.',
+        svg: `
+          <svg viewBox="0 0 420 220" class="w-full max-w-[420px] h-auto">
+            <!-- Đường tứ diện tham chiếu -->
+            <polygon points="210,36 112,162 308,162" fill="rgba(168,85,247,0.06)" stroke="#64748b" stroke-width="1.2" stroke-dasharray="3 3"/>
+            <!-- Liên kết Xe = O -->
+            <line x1="210" y1="115" x2="210" y2="38" stroke="#c084fc" stroke-width="3.5"/>
+            <line x1="210" y1="115" x2="114" y2="160" stroke="#c084fc" stroke-width="3.5"/>
+            <line x1="210" y1="115" x2="306" y2="160" stroke="#c084fc" stroke-width="3.5"/>
+            <line x1="210" y1="115" x2="210" y2="174" stroke="#e879f9" stroke-width="2.5" stroke-dasharray="4 2"/>
+            <!-- Trung tâm Xe -->
+            <circle cx="210" cy="115" r="21" fill="#9333ea"/><text x="210" y="120" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Xe</text>
+            <!-- 4 nguyên tử O -->
+            <circle cx="210" cy="36" r="15" fill="#f43f5e"/><text x="210" y="40" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text>
+            <circle cx="112" cy="162" r="15" fill="#f43f5e"/><text x="112" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text>
+            <circle cx="308" cy="162" r="15" fill="#f43f5e"/><text x="308" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">O</text>
+            <circle cx="210" cy="176" r="13" fill="#e11d48"/><text x="210" y="180" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">O</text>
+            <text x="210" y="206" text-anchor="middle" fill="#e9d5ff" font-size="11" font-family="monospace">Tứ diện đều (Tetrahedral • Góc 109.5° • Hóa trị +8)</text>
+          </svg>
+        `
+      }
+    };
+
+    const svgDisplayBox = document.getElementById('svgDisplayBox');
+    const structureInfoBox = document.getElementById('structureInfoBox');
+    const tabButtons = document.querySelectorAll('#structureTabs .tab-btn');
+
+    function renderStructure(key) {
+      const item = structureData[key];
+      svgDisplayBox.innerHTML = item.svg;
+      structureInfoBox.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+          <h4 class="text-base font-bold text-white">${item.title}</h4>
+          <span class="text-xs font-mono-code text-purple-200 bg-purple-500/15 px-2.5 py-1 rounded border border-purple-400/30">${item.formula}</span>
+        </div>
+        <p class="text-sm text-slate-300 leading-relaxed">${item.desc}</p>
+      `;
+    }
+
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tabButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderStructure(btn.dataset.key);
+      });
+    });
+
+    // Hiển thị mặc định
+    renderStructure('xef2');
+  </script>
+</body>
+</html>
